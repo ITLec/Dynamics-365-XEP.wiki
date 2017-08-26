@@ -7,7 +7,7 @@ Here we will take care of Microsoft Dynamics 365 Customer Engagement Portals Sou
 
 Our main objective to contribute and support all the dynamics community.
 
-In case you want contribute (donate, develop, code, test), you are more than welcome and we will mention you and highlight all your valuable efforts.
+In case you want contribute (donate, develop, code, test, add more requirements, report bugs), you are more than welcome and we will mention you and highlight all your valuable efforts.
 
 For more information, Feel free to contact Rasheed@ITLec.com
 
